@@ -3,7 +3,7 @@ privacy policy
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Arrows: Solve The Puzzle - Privacy Policy</title>
+<title>Crown Chronicle Life Simulator - Privacy Policy</title>
 <style>
 body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
 h1 { color: #8B5A2B; }
@@ -13,10 +13,10 @@ h2 { color: #6B4423; margin-top: 30px; }
 </head>
 <body>
 
-<h1>Privacy Policy - Arrows: Solve The Puzzle</h1>
+<h1>Privacy Policy - Crown Chronicle Life Simulator</h1>
 <p class="date">Last updated: August 9, 2026</p>
 
-<p>This Privacy Policy describes how Arrows: Solve The Puzzle ("we", "us", or "our") collects, uses, and shares information when you use our mobile game Arrows: Solve The Puzzle ("the App").</p>
+<p>This Privacy Policy describes how Crown Chronicle Life Simulator ("we", "us", or "our") collects, uses, and shares information when you use our mobile game Crown Chronicle Life Simulator ("the App").</p>
 
 <h2>1. Information We Collect</h2>
 <p>We collect the following types of information:</p>
